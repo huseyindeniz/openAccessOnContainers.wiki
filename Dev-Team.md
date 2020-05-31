@@ -1,5 +1,3 @@
-# Dev Team
-
 ## Responsibilities
 1. Sending updates to the submodules of the project.
 2. Getting updates from the submodules of the project.
