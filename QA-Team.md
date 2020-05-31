@@ -1,4 +1,4 @@
-#### Prerequsities for the Team Member Machine
+### Prerequsities for the Team Member Machine
 
 1. Docker should be installed.
 2. Nodejs should be installed.
