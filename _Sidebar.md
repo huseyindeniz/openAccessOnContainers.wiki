@@ -9,4 +9,4 @@
 
 ### CI/CD
 * [Branches](https://github.com/huseyindeniz/openAccessOnContainers/wiki/Branches)
-* [Gtihub Actions](https://github.com/huseyindeniz/openAccessOnContainers/wiki/Github-Actions)
+* [Github Actions](https://github.com/huseyindeniz/openAccessOnContainers/wiki/Github-Actions)
