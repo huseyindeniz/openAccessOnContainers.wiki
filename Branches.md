@@ -21,6 +21,3 @@
 6. <b>hotfix</b>: Hot bug fix branches. 
     - Cuts from the master. 
     - Sends PRs to the master.
-
-### Actions
-... will be updated.
