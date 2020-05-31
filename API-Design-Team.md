@@ -1,4 +1,4 @@
-# Prerequsities for the developer machine
+# Prerequsities for the Developer Machine
 
 1. Docker should be installed.
 2. Nodejs should be installed.
