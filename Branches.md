@@ -1,4 +1,3 @@
-# Branches
 1. <b>master</b>: Main branch for the releases.
     - Never changes directly. 
     - Accepts merges with the dev.
