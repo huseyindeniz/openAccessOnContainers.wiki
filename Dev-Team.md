@@ -42,14 +42,12 @@
 1. Switch to the <b>dev</b> branch.
 2. <code>git checkout -b {send-updates-to-submodules-desc}</code> to create a new branch.
 3. Switch to the new branch.
-4. <code>git submodule foreach git checkout dev</code>
-5. <code>git submodule foreach git pull origin dev</code>
+4. <code>git submodule foreach git checkout master</code>
+5. <code>git submodule foreach git pull origin master</code>
 6. Make your changes in the submodules.
 7. <code>git submodule foreach git add .</code>
 8. <code>git submodule foreach git commit -m "send changes to the submodules"</code>
-9. <code>git submodule foreach git push origin dev</code>
-10. Wait till all submodules integrate the changes to their master branches. When all confirms the changes
+9. <code>git submodule foreach git push origin master</code>
 11. <code>git add .</code>
 12. <code>git commit -m "latest updates sent to submodules"</code>
-13. <code>git push origin {send-updates-from-submodules-desc}</code>
-14. Create a PR to the <b>qa</b> branch.
+13. <code>git push origin {send-updates-to-submodules-desc}</code>
